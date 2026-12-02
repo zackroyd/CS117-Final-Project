@@ -1,0 +1,30 @@
+{
+  "radius_miles": 5.0,
+  "top_k": 5,
+  "results": {
+    "Baseline": {
+      "accuracy": 0.5471698113207547,
+      "correct": 203,
+      "total": 371,
+      "top1_accuracy": 0.4609164420485175
+    },
+    "Highly Distinctive": {
+      "accuracy": 0.8909090909090909,
+      "correct": 98,
+      "total": 110,
+      "top1_accuracy": 0.8454545454545455
+    },
+    "Medium Distinctive": {
+      "accuracy": 0.5772357723577236,
+      "correct": 71,
+      "total": 123,
+      "top1_accuracy": 0.43902439024390244
+    },
+    "Low Distinctive": {
+      "accuracy": 0.2463768115942029,
+      "correct": 34,
+      "total": 138,
+      "top1_accuracy": 0.17391304347826086
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# macOS
+.DS_Store
+# Full photo set is downloaded from the README link, not committed
+data/images/
+# Local secrets (API keys)
+.env

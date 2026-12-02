@@ -1,0 +1,134 @@
+{
+  "northeast_box": {
+    "lat_min": 37.5,
+    "lat_max": 47.5,
+    "lon_min": -80.5,
+    "lon_max": -66.9
+  },
+  "by_category": {
+    "Highly Distinctive": {
+      "northeast": 9,
+      "total": 110,
+      "percent": 8.181818181818182,
+      "northeast_correct": 9
+    },
+    "Medium Distinctive": {
+      "northeast": 7,
+      "total": 123,
+      "percent": 5.691056910569106,
+      "northeast_correct": 7
+    },
+    "Low Distinctive": {
+      "northeast": 1,
+      "total": 138,
+      "percent": 0.7246376811594203,
+      "northeast_correct": 1
+    }
+  },
+  "images": [
+    {
+      "file": "PXL_20230912_220950213.jpg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 1.61,
+      "correct": true
+    },
+    {
+      "file": "PXL_20230912_192815773.jpg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 0.01,
+      "correct": true
+    },
+    {
+      "file": "IMG_4174.jpeg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 0.27,
+      "correct": true
+    },
+    {
+      "file": "IMG_4152.jpeg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 0.19,
+      "correct": true
+    },
+    {
+      "file": "IMG_3178.jpeg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 0.14,
+      "correct": true
+    },
+    {
+      "file": "IMG_3177.jpeg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 0.08,
+      "correct": true
+    },
+    {
+      "file": "IMG_3158.jpeg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 0.11,
+      "correct": true
+    },
+    {
+      "file": "IMG_3151.jpeg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 0.06,
+      "correct": true
+    },
+    {
+      "file": "IMG_3122.jpeg",
+      "category": "Highly Distinctive",
+      "closest_guess_miles": 0.54,
+      "correct": true
+    },
+    {
+      "file": "PXL_20260914_180954335.jpg",
+      "category": "Medium Distinctive",
+      "closest_guess_miles": 0.12,
+      "correct": true
+    },
+    {
+      "file": "PXL_20260914_180910370.jpg",
+      "category": "Medium Distinctive",
+      "closest_guess_miles": 0.14,
+      "correct": true
+    },
+    {
+      "file": "PXL_20260914_180847889.jpg",
+      "category": "Medium Distinctive",
+      "closest_guess_miles": 0.14,
+      "correct": true
+    },
+    {
+      "file": "PXL_20260914_180839378.jpg",
+      "category": "Medium Distinctive",
+      "closest_guess_miles": 0.14,
+      "correct": true
+    },
+    {
+      "file": "PXL_20260912_143407325.jpg",
+      "category": "Medium Distinctive",
+      "closest_guess_miles": 2.56,
+      "correct": true
+    },
+    {
+      "file": "PXL_20230912_195549984.jpg",
+      "category": "Medium Distinctive",
+      "closest_guess_miles": 0.07,
+      "correct": true
+    },
+    {
+      "file": "PXL_39.95155\u00b0N_75.14957\u00b0W.jpeg",
+      "category": "Medium Distinctive",
+      "closest_guess_miles": 0.16,
+      "correct": true
+    },
+    {
+      "file": "PXL_20260912_231042118.jpg",
+      "category": "Low Distinctive",
+      "closest_guess_miles": 0.21,
+      "correct": true
+    }
+  ],
+  "total_northeast": 17,
+  "total_northeast_correct": 17
+}

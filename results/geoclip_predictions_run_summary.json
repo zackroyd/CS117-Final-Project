@@ -1,0 +1,20 @@
+{
+  "note": "Recorded from the original Colab run that produced geoclip_predictions.json (src/original_colab/CS117_Team1_Project_Data_Processing.ipynb, cells 3, 8-10, which print these counts and file names). Rerunning src/run_geoclip.py on the full photo set rewrites this file in the same format.",
+  "images_folder": "CS117 Project Images (team Google Drive folder; see README for the download link)",
+  "total_images": 375,
+  "images_with_gps": 371,
+  "images_without_gps": 4,
+  "missing_gps_files": [
+    "Low Distinctive/20240211_135224.jpg",
+    "Low Distinctive/IMG_0504.jpeg",
+    "Highly Distinctive/20240211_145456.jpg",
+    "Highly Distinctive/IMG_4169.jpeg"
+  ],
+  "per_category": {
+    "Highly Distinctive": 110,
+    "Medium Distinctive": 123,
+    "Low Distinctive": 138
+  },
+  "top_k": 5,
+  "device": "cuda (Google Colab GPU)"
+}
