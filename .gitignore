@@ -10,3 +10,5 @@ venv/
 data/images/
 # Local secrets (API keys)
 .env
+# Demo figures show personal photos
+results/demo/

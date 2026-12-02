@@ -15,6 +15,7 @@ We asked how the distinctiveness of a photo affects how accurately the pretraine
 | `src/plot_maps.py` | Experiment 3. Maps of photos guessed correctly (green) and incorrectly (red), globally and zoomed into Southern California |
 | `src/northeast.py` | Experiment 4. The Northeast US anomaly: photo counts per category and their accuracy |
 | `src/failure_analysis.py` | Experiment 5. Every number on the "Where it fails" slides: case studies, the Irvine-area photos, the SoCal skew, distinct locations, distance cutoffs, confidence intervals |
+| `src/demo.py` | Live demo. Runs GeoCLIP on any photo you give it and prints the top-5 guesses with place names, map links and, if the photo has GPS, the error in miles; saves the photo next to a map of the guesses |
 | `src/geo_utils.py` | Shared helpers: Haversine distance, EXIF GPS reading, region definitions, Wilson confidence interval |
 | `src/sort_images.py` | Labeling tool. Shows each photo; press q, w or e to move it into a category folder |
 | `src/original_colab/` | Our original Colab notebooks and scripts, kept unchanged for history. They use Google Drive paths, so they are **not** needed to reproduce the results; the scripts above are ports of them. `Image_Evaluation.ipynb` is an earlier run on an earlier sort of the photos, so its numbers differ slightly from the final ones |
@@ -33,13 +34,14 @@ This repository is not a fork, and no external code is copied into it (`third_pa
 | CLIP ViT-L/14 | [huggingface.co/openai/clip-vit-large-patch14](https://huggingface.co/openai/clip-vit-large-patch14) | Image backbone; GeoCLIP downloads it automatically on first use |
 | MP-16 (Flickr) | described in the GeoCLIP paper | GeoCLIP's training data. We did not use it directly; we mention it because it explains some failures |
 | CARTO basemaps / OpenStreetMap | [carto.com/basemaps](https://carto.com/basemaps), [openstreetmap.org/copyright](https://www.openstreetmap.org/copyright) | Background map tiles in `plot_maps.py` (and on our slides), fetched through [contextily](https://github.com/geopandas/contextily); needs a free API key |
+| OpenStreetMap Nominatim | [nominatim.org](https://nominatim.org/) (via [geopy](https://github.com/geopy/geopy)) | Turns guessed coordinates into place names in `src/demo.py` |
 | Esri World Light Gray Canvas | [World_Light_Gray_Base](https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer) | Fallback background map in `plot_maps.py` when no CARTO key is set |
 | Haversine formula and Wilson score interval | standard formulas | Implemented in `src/geo_utils.py` |
 | Python libraries | see `requirements.txt` | PyTorch, Transformers, Pillow, pandas, GeoPandas, Shapely, matplotlib |
 | Photos | our own | All 375 photos were taken by team members. No external image dataset was used |
 | Slide 12 reference images (Paris Las Vegas, Amsterdam Schiphol) | **TODO (team): add source links** | Shown next to our photos for comparison; not used in any experiment |
 
-**AI tools.** Claude (Anthropic) wrote the following files by porting our original notebooks and scripts into standalone command-line scripts: `src/geo_utils.py`, `src/run_geoclip.py`, `src/evaluate.py`, `src/plot_maps.py`, `src/northeast.py`, `src/failure_analysis.py`, `src/sort_images.py`. It also drafted this README and `requirements.txt`. The experiment logic in those scripts comes from `src/original_colab/`. **TODO (team): if an AI tool (for example Gemini in Colab) wrote whole functions in `src/original_colab/`, name the tool and the files here.**
+**AI tools.** Claude (Anthropic) wrote the following files by porting our original notebooks and scripts into standalone command-line scripts: `src/geo_utils.py`, `src/run_geoclip.py`, `src/evaluate.py`, `src/plot_maps.py`, `src/northeast.py`, `src/failure_analysis.py`, `src/sort_images.py`, `src/demo.py`. It also drafted this README and `requirements.txt`. The experiment logic in those scripts comes from `src/original_colab/`. **TODO (team): if an AI tool (for example Gemini in Colab) wrote whole functions in `src/original_colab/`, name the tool and the files here.**
 
 ## 4. Setup and experiments
 
@@ -78,6 +80,18 @@ The first GeoCLIP run downloads the CLIP backbone (about 1.7 GB) from Hugging Fa
 The quick version (1q) checks that the GeoCLIP pipeline runs end to end on a few photos. It reproduces the format of `results/geoclip_predictions.json` and an accuracy for those photos, not the full-set numbers.
 
 Experiment 1 writes `results/geoclip_predictions.json`, which Experiments 2 to 5 read. The committed copy comes from our original Colab GPU run, so its `file_path` fields still show Google Drive paths; the scripts only use the category folder name in each path. Experiments 2 to 5 accept `--predictions <file>` to analyze a different run. **Map backgrounds (Experiment 3).** Our slides use CARTO basemaps, which need a free API key from [carto.com/basemaps/apikey](https://carto.com/basemaps/apikey). To use one, run `cp .env.example .env` and paste your key into `.env`; that file is git-ignored, so the key is never committed. Without a key, `plot_maps.py` uses Esri's light gray basemap, which needs no key; the plotted points are identical. `plot_maps.py --no-basemap` draws the same points without downloading any tiles.
+
+### Demo: try GeoCLIP on any photo
+
+This is not one of the reported results; it's for trying the model on new photos.
+
+```bash
+python src/demo.py path/to/photo.jpg               # one photo
+python src/demo.py photo1.jpg photo2.jpg            # several; the model loads once
+python src/demo.py "data/sample/Highly Distinctive/"*.jpg
+```
+
+It prints GeoCLIP's top-5 guesses with place names and Google Maps links. If the photo has GPS in its EXIF metadata, it also prints each guess's distance from the true location and whether the photo counts as correct under our 5-mile rule. The figure is saved to `results/demo/<photo name>_demo.png`; that folder is git-ignored because it shows your photos. Use `.jpg`, `.jpeg` or `.png` files; convert iPhone `.heic` photos to JPEG first. Add `--no-names` to skip the place-name lookup.
 
 ## 5. Results
 
