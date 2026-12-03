@@ -16,19 +16,19 @@ Slide numbers refer to the final deck: 1 title, 2 problem, 3 data/baseline,
 - photos collected and/or labeled
 
 ## Zachary Ackroyd
-- TODO: files written (which files in `src/original_colab/`)
-- TODO: experiments run
-- TODO: photos collected and/or labeled (how many)
-- Presentation: TODO slides
+- Wrote: `src/original_colab/ImageSorter/imagesorter.py`, `src/original_colab/Map_Plots.ipynb`, `src/original_colab/coordinateMath.py`, `src/original_colab/coordinateMath.py/metadata.py`, Helped with `src/original_colab/CS117_Team1_Project_Data_Processing.ipynb`
+- Experiments Run: Map Plots results slides (Global and SoCal). Calculated Baseline Accuracy.
+- Collected and Labeled 316 Images
+- Created and Presented all map plot slides (slides 6 - 11). Created 'What We Did' slide (presented by Yicheng)
 
 ## Pratham Hebbar
-- TODO: files written (which files in `src/original_colab/`)
-- TODO: experiments run
+- Helped with `src/original_colab/CS117_Team1_Project_Data_Processing.ipynb`
+- Ran original demo for project proposal.
 - TODO: photos collected and/or labeled (how many)
 - Presentation: TODO slides
 
 ## Yicheng Tai
-- TODO: files written (which files in `src/original_colab/`)
-- TODO: experiments run
+- Most prominent contributor for `src/original_colab/CS117_Team1_Project_Data_Processing.ipynb`
+- Calculated baseline accuracy and accuracies for each category. Created accuracies plot for all categories. Processed data by removing photos without GPS coordinates in their metadata.
 - TODO: photos collected and/or labeled (how many)
-- Presentation: TODO slides
+- Created and presented 'The Result Accuracies' slide. Presented 'What We Did' slide
