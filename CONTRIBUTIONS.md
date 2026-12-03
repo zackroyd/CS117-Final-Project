@@ -24,7 +24,7 @@ Slide numbers refer to the final deck: 1 title, 2 problem, 3 data/baseline,
 ## Pratham Hebbar
 - Helped with `src/original_colab/CS117_Team1_Project_Data_Processing.ipynb`
 - Ran original demo for project proposal.
-- TODO: photos collected and/or labeled (how many)
+- Collected and labeled images.
 - Created and Presented 'Problem Statement' and 'Data and baseline metric' slides
 
 ## Yicheng Tai
