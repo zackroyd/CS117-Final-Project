@@ -30,5 +30,5 @@ Slide numbers refer to the final deck: 1 title, 2 problem, 3 data/baseline,
 ## Yicheng Tai
 - Most prominent contributor for `src/original_colab/CS117_Team1_Project_Data_Processing.ipynb`
 - Calculated baseline accuracy and accuracies for each category. Created accuracies plot for all categories. Processed data by removing photos without GPS coordinates in their metadata.
-- TODO: photos collected and/or labeled (how many)
+- Collected and labeled images.
 - Created and presented 'The Result Accuracies' slide. Presented 'What We Did' slide
