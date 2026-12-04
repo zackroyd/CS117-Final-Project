@@ -39,9 +39,9 @@ This repository is not a fork, and no external code is copied into it (`third_pa
 | Haversine formula and Wilson score interval | standard formulas | Implemented in `src/geo_utils.py` |
 | Python libraries | see `requirements.txt` | PyTorch, Transformers, Pillow, pandas, GeoPandas, Shapely, matplotlib |
 | Photos | our own | All 375 photos were taken by team members. No external image dataset was used |
-| Slide 12 reference images (Paris Las Vegas, Amsterdam Schiphol) | **TODO (team): add source links** | Shown next to our photos for comparison; not used in any experiment |
+| Slide 12 reference images (Paris Las Vegas, Amsterdam Schiphol) |  Shown next to our photos for comparison; not used in any experiment |
 
-**AI tools.** Claude (Anthropic) wrote the following files by porting our original notebooks and scripts into standalone command-line scripts: `src/geo_utils.py`, `src/run_geoclip.py`, `src/evaluate.py`, `src/plot_maps.py`, `src/northeast.py`, `src/failure_analysis.py`, `src/sort_images.py`, `src/demo.py`. It also drafted this README and `requirements.txt`. The experiment logic in those scripts comes from `src/original_colab/`. **TODO (team): if an AI tool (for example Gemini in Colab) wrote whole functions in `src/original_colab/`, name the tool and the files here.**
+**AI tools.** Claude (Anthropic) wrote the following files by porting our original notebooks and scripts into standalone command-line scripts: `src/geo_utils.py`, `src/run_geoclip.py`, `src/evaluate.py`, `src/plot_maps.py`, `src/northeast.py`, `src/failure_analysis.py`, `src/sort_images.py`, `src/demo.py`. It also drafted this README and `requirements.txt`. The experiment logic in those scripts comes from `src/original_colab/`. 
 
 ## 4. Setup and experiments
 
@@ -61,7 +61,7 @@ All commands below are run from the repository root with the virtual environment
 
 **Data.** Experiments 2 to 5 need only `results/geoclip_predictions.json`, which is committed, so they run right after setup. Experiment 1 needs the photos:
 
-- **Full photo set** (375 photos, **TODO: size**): download from **TODO (team): Google Drive link, shared as "anyone with the link"**, then unzip so the folders sit at `data/images/Highly Distinctive/`, `data/images/Medium Distinctive/` and `data/images/Low Distinctive/`.
+- **Full photo set** (375 photos): download from **https://drive.google.com/drive/folders/18aACI6Fhxn9Ey55LUI7ACNwVAsjmYXYp?usp=sharing (need UCI login)**, then unzip so the folders sit at `data/images/Highly Distinctive/`, `data/images/Medium Distinctive/` and `data/images/Low Distinctive/`.
 - **Sample** (for the quick version): already in `data/sample/`.
 
 The first GeoCLIP run downloads the CLIP backbone (about 1.7 GB) from Hugging Face.
