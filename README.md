@@ -87,8 +87,7 @@ This is not one of the reported results; it's for trying the model on new photos
 
 ```bash
 python src/demo.py path/to/photo.jpg               # one photo
-python src/demo.py photo1.jpg photo2.jpg            # several; the model loads once
-python src/demo.py "data/sample/Highly Distinctive/"*.jpg
+python src/demo.py data/sample/HighDistinctive.jpg data/sample/LowDistinctive.jpg data/sample/MediumDistinctive.jpg    # runs all three provided sample images, and computes accuracy based on our pipeline (if one of any of the top 5 predictions is within 5 miles)
 ```
 
 It prints GeoCLIP's top-5 guesses with place names and Google Maps links. If the photo has GPS in its EXIF metadata, it also prints each guess's distance from the true location and whether the photo counts as correct under our 5-mile rule. The figure is saved to `results/demo/<photo name>_demo.png`; that folder is git-ignored because it shows your photos. Use `.jpg`, `.jpeg` or `.png` files; convert iPhone `.heic` photos to JPEG first. Add `--no-names` to skip the place-name lookup.
