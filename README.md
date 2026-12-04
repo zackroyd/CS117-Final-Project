@@ -39,7 +39,7 @@ This repository is not a fork, and no external code is copied into it (`third_pa
 | Haversine formula and Wilson score interval | standard formulas | Implemented in `src/geo_utils.py` |
 | Python libraries | see `requirements.txt` | PyTorch, Transformers, Pillow, pandas, GeoPandas, Shapely, matplotlib |
 | Photos | our own | All 375 photos were taken by team members. No external image dataset was used |
-| Slide 12 reference images (Paris Las Vegas, Amsterdam Schiphol) |  Shown next to our photos for comparison; not used in any experiment |
+| Slide 12 reference images (Paris Las Vegas, Amsterdam Schiphol) |  Shown next to our photos for comparison; not used in any experiment. [Las Vegas Paris Hotel](https://stock.adobe.com/images/Paris-hotel-complex-in-The-Strip-in-Las-Vegas%2C-NV/2028942834) [Schiphol](https://velvetescape.com/wp-content/uploads/2011/10/IMG_7684-640x481.jpeg)|
 
 **AI tools.** Claude (Anthropic) wrote the following files by porting our original notebooks and scripts into standalone command-line scripts: `src/geo_utils.py`, `src/run_geoclip.py`, `src/evaluate.py`, `src/plot_maps.py`, `src/northeast.py`, `src/failure_analysis.py`, `src/sort_images.py`, `src/demo.py`. It also drafted this README and `requirements.txt`. The experiment logic in those scripts comes from `src/original_colab/`. 
 
